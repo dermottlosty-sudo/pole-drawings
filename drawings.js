@@ -1,5 +1,5 @@
 var drawingData = { 
-  "lastUpdated": "28/09/2026  8:13", 
+  "lastUpdated": "02/12/2026 11:48", 
   "folders": { 
     "1 Risk Assessments": [ 
           "RA137 - Pole Fabrication and Associated Activities Rev 5 April 2024.pdf" 
@@ -16,7 +16,7 @@ var drawingData = {
         , "Module 2 - Product & Stock Labelling Rev 3 Aug 2020.pdf" 
         , "Module 3 - Moisture Measuring Rev 10 Nov 2023.pdf" 
         , "Module 5 - Pole Marking Rev 11 Dec 2024.pdf" 
-        , "Module 6 - Bleeding Poles Rev 4 June 2023.pdf" 
+        , "Module 6 - Bleeding Poles Rev 5 Dec 2026.pdf" 
         , "QTG116 - Pole Fabrication Checklist Rev 13 Oct 2025.pdf" 
         , "QTG119 - Fabrication of Contractor Poles Rev 10 Sep 2026.pdf" 
 ]      , 
